@@ -1,18 +1,19 @@
 {
-  "name": "fipy",
-  "version": "1.0.0",
-  "title": "مكتبة fipy للغة APL",
-  "description": "المعادلات التفاضلية الجزئية. كلمات عربية للغة APL تلف حزمة fipy.",
-  "entry": "fipy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fipy"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fipy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fipy"
+ "name": "fipy",
+ "version": "1.0.0",
+ "title": "مكتبة fipy للغة APL",
+ "description": "المعادلات التفاضلية الجزئية. كلمات عربية للغة APL تلف حزمة fipy.",
+ "entry": "fipy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fipy"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fipy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fipy",
+ "package": "FiPy"
 }
